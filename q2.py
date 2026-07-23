@@ -6,4 +6,3 @@ while True:
     else:
         print("Senha incorreta. Tente novamente")
 
-        print("lalala")
